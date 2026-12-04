@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr20-governed-rsi-2026-12-02",
+  "seal": "OMEGA-000001636",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T11:14:05Z",
+  "sealed_merkle_root": "73ac9f3c231b39de1fbb5dcd55b72a4968c963ec422e2b475211dac339158a66",
+  "root_matches": true,
+  "study_verdict": "PASS"
+ }
+]

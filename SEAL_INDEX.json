@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr20-governed-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001636",
+   "seal_number": 1636,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "73ac9f3c231b39de1fbb5dcd55b72a4968c963ec422e2b475211dac339158a66",
+   "verifier": "verify_ksr20_offline.py: exit 0 \u00b7 KSR20 BUNDLE VERIFIED",
+   "ip_flagged": 0,
+   "decision_id": "fd_f27b805f17ef436abeef6e11",
+   "sealed_at": "2026-12-02T11:14:05Z",
+   "bundle": "https://clawx.click/evidence/ksr20-governed-rsi-2026-12-02/"
+  }
+ }
+}
